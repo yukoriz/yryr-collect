@@ -494,6 +494,29 @@
                 "info": "大室家×アトレ秋葉原联动宣传图"
             },
             {
+      "src": "images/20231201-ohmuroakiba/sum-01.webp",
+      "name": "商品汇总图1",
+      "roles": [],
+      "goods": [],
+      "info": "前半商品一览，含徽章、拍立得、挂件、立牌、挂画、杯垫等"
+    },
+
+    {
+      "src": "images/20231201-ohmuroakiba/sum-02.webp",
+      "name": "商品汇总图2",
+      "roles": [],
+      "goods": [],
+      "info": "T恤、亚克力板、红茶罐、手巾、茶杯、手幅等商品一览"
+    },
+        {
+      "src": "images/20231201-ohmuroakiba/sum-03.webp",
+      "name": "商品汇总图（后半追加）",
+      "roles": [],
+      "goods": [],
+      "info": "12月15日起追加商品：收纳包、联动亚克力挂件、贴纸、托特包"
+    },
+
+            {
                 "src": "images/20231201-ohmuroakiba/extra-01.webp",
                 "name": "购入特典 全息贴纸",
                 "roles": ["大室樱子","大室抚子","园川惠","三轮蓝","八重野美穗","大室花子","小川心","相马未来","高崎美咲"],
@@ -802,21 +825,21 @@
                 "info": "追加商品"
             },
             {
-                "src": "images/20231201-ohmuroakiba/36.webp",
+                "src": "images/20231201-ohmuroakiba/37.webp",
                 "name": "大室家简笔画挂件",
                 "roles": ["大室樱子", "大室抚子", "大室花子"],
                 "goods": ["挂件"],
                 "info": "追加商品"
             },
             {
-                "src": "images/20231201-ohmuroakiba/36.webp",
+                "src": "images/20231201-ohmuroakiba/38.webp",
                 "name": "大室家贴纸",
                 "roles": ["大室花子", "小川心", "相马未来", "高崎美咲","高中组","小学组","大室家"],
                 "goods": ["贴纸"],
                 "info": "追加商品"
             },
             {
-                "src": "images/20231201-ohmuroakiba/36.webp",
+                "src": "images/20231201-ohmuroakiba/39.webp",
                 "name": "大室家帆布包",
                 "roles": ["大室家"],
                 "goods": ["袋子"],

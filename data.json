@@ -1194,32 +1194,32 @@
         "title": "摇曳百合25卷",
         "aliases": ["yryr25", "摇曳百合25册漫画","摇曳百合第25卷"],
         "date": "2026-10-28",
-        "cover": "images/20261028-yryr25/cover-01.webp",
+        "cover": "bookextra:images/20261028-yryr25/cover-01.webp",
         "desc": "活动时间：2026-10-28\n备注：摇曳百合25，各店铺购入特典插画卡。",
         "photos": [
             {
-                "src": "images/20261028-yryr25/cover-01.webp",
+                "src": "bookextra:images/20261028-yryr25/cover-01.webp",
                 "name": "普装版封面",
                 "roles": ["赤座灯里","吉川千夏"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20261028-yryr25/cover-02.webp",
+                "src": "bookextra:images/20261028-yryr25/cover-02.webp",
                 "name": "特装版封面",
                 "roles": ["赤座灯里","吉川千夏"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20261028-yryr25/extra.webp",
+                "src": "bookextra:images/20261028-yryr25/extra.webp",
                 "name": "小册子",
                 "roles": ["船见真理"],
                 "goods": ["册子/本子"],
                 "info": "特装版附赠"
             },
             {
-                "src": "images/20261028-yryr25/sum.webp",
+                "src": "bookextra:images/20261028-yryr25/sum.webp",
                 "name": "特典汇总图",
                 "roles": [],
                 "goods": [],
@@ -1266,32 +1266,32 @@
         "title": "摇曳百合24卷",
         "aliases": ["yryr24", "摇曳百合24册漫画"],
         "date": "2025-10-30",
-        "cover": "images/20251030-yryr24/cover-01.webp",
+        "cover": "bookextra:images/20251030-yryr24/cover-01.webp",
         "desc": "活动时间：2025-10-30\n备注：摇曳百合24，各店铺购入特典插画卡。",
         "photos": [
             {
-                "src": "images/20251030-yryr24/cover-01.webp",
+                "src": "bookextra:images/20251030-yryr24/cover-01.webp",
                 "name": "普装版封面",
                 "roles": ["学生会"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20251030-yryr24/cover-02.webp",
+                "src": "bookextra:images/20251030-yryr24/cover-02.webp",
                 "name": "特装版封面",
                 "roles": ["学生会"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20251030-yryr24/extra.webp",
+                "src": "bookextra:images/20251030-yryr24/extra.webp",
                 "name": "小册子",
                 "roles": ["岁纳京子","池田千鹤","松本理世","大室抚子"],
                 "goods": ["册子/本子"],
                 "info": "特装版附赠"
             },
             {
-                "src": "images/20251030-yryr24/sum.webp",
+                "src": "bookextra:images/20251030-yryr24/sum.webp",
                 "name": "特典汇总图",
                 "roles": [],
                 "goods": [],
@@ -1338,32 +1338,32 @@
         "title": "摇曳百合23卷",
         "aliases": ["yryr23", "摇曳百合23册漫画","摇曳百合第23卷"],
         "date": "2024-12-24",
-        "cover": "images/20241224-yryr23/cover-01.webp",
+        "cover": "bookextra:images/20241224-yryr23/cover-01.webp",
         "desc": "活动时间：2024-12-24\n备注：摇曳百合23，各店铺购入特典插画卡。",
         "photos": [
             {
-                "src": "images/20241224-yryr23/cover-01.webp",
+                "src": "bookextra:images/20241224-yryr23/cover-01.webp",
                 "name": "普装版封面",
                 "roles": ["杉浦绫乃","船见结衣"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20241224-yryr23/cover-02.webp",
+                "src": "bookextra:images/20241224-yryr23/cover-02.webp",
                 "name": "特装版封面",
                 "roles": ["杉浦绫乃","船见结衣"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20241224-yryr23/extra.webp",
+                "src": "bookextra:images/20241224-yryr23/extra.webp",
                 "name": "小册子",
                 "roles": ["杉浦绫乃","船见结衣"],
                 "goods": ["册子/本子"],
                 "info": "特装版附赠"
             },
             {
-                "src": "images/20241224-yryr23/sum.webp",
+                "src": "bookextra:images/20241224-yryr23/sum.webp",
                 "name": "特典汇总图",
                 "roles": [],
                 "goods": [],
@@ -1410,32 +1410,32 @@
         "title": "摇曳百合22卷",
         "aliases": ["yryr22", "摇曳百合22册漫画","摇曳百合第22卷"],
         "date": "2022-12-26",
-        "cover": "images/20221226-yryr22/cover-01.webp",
+        "cover": "bookextra:images/20221226-yryr22/cover-01.webp",
         "desc": "活动时间：2022-12-26\n备注：摇曳百合22，各店铺购入特典插画卡。",
         "photos": [
             {
-                "src": "images/20221226-yryr22/cover-01.webp",
+                "src": "bookextra:images/20221226-yryr22/cover-01.webp",
                 "name": "普装版封面",
                 "roles": ["二年级组"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20221226-yryr22/cover-02.webp",
+                "src": "bookextra:images/20221226-yryr22/cover-02.webp",
                 "name": "特装版封面",
                 "roles": ["二年级组"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20221226-yryr22/extra.webp",
+                "src": "bookextra:images/20221226-yryr22/extra.webp",
                 "name": "小册子",
                 "roles": ["姐姐组"],
                 "goods": ["册子/本子"],
                 "info": "特装版附赠"
             },
             {
-                "src": "images/20221226-yryr22/sum.webp",
+                "src": "bookextra:images/20221226-yryr22/sum.webp",
                 "name": "特典汇总图",
                 "roles": [],
                 "goods": [],
@@ -1482,32 +1482,32 @@
         "title": "摇曳百合21卷",
         "aliases": ["yryr21", "摇曳百合21册漫画", "摇曳百合第21卷"],
         "date": "2021-12-27",
-        "cover": "images/20211227-yryr21/cover-01.webp",
+        "cover": "bookextra:images/20211227-yryr21/cover-01.webp",
         "desc": "活动时间：2021-12-27\n备注：摇曳百合21，各店铺购入特典插画卡。",
         "photos": [
             {
-                "src": "images/20211227-yryr21/cover-01.webp",
+                "src": "bookextra:images/20211227-yryr21/cover-01.webp",
                 "name": "普装版封面",
                 "roles": ["一年级组"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20211227-yryr21/cover-02.webp",
+                "src": "bookextra:images/20211227-yryr21/cover-02.webp",
                 "name": "特装版封面",
                 "roles": ["一年级组"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20211227-yryr21/extra.webp",
+                "src": "bookextra:images/20211227-yryr21/extra.webp",
                 "name": "小册子",
                 "roles": ["其他"],
                 "goods": ["册子/本子"],
                 "info": "特装版附赠"
             },
             {
-                "src": "images/20211227-yryr21/sum.webp",
+                "src": "bookextra:images/20211227-yryr21/sum.webp",
                 "name": "特典汇总图",
                 "roles": [],
                 "goods": [],
@@ -1554,32 +1554,32 @@
         "title": "摇曳百合20卷",
         "aliases": ["yryr20", "摇曳百合20册漫画", "摇曳百合第20卷"],
         "date": "2021-08-31",
-        "cover": "images/20210831-yryr20/cover-01.webp",
+        "cover": "bookextra:images/20210831-yryr20/cover-01.webp",
         "desc": "活动时间：2021-08-31\n备注：摇曳百合20，各店铺购入特典插画卡，含同时购入特典。",
         "photos": [
             {
-                "src": "images/20210831-yryr20/cover-01.webp",
+                "src": "bookextra:images/20210831-yryr20/cover-01.webp",
                 "name": "普装版封面",
                 "roles": ["娱乐部"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20210831-yryr20/cover-02.webp",
+                "src": "bookextra:images/20210831-yryr20/cover-02.webp",
                 "name": "特装版封面",
                 "roles": ["娱乐部"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20210831-yryr20/extra.webp",
+                "src": "bookextra:images/20210831-yryr20/extra.webp",
                 "name": "小册子",
                 "roles": ["赤座灯里"],
                 "goods": ["册子/本子"],
                 "info": "特装版附赠"
             },
             {
-                "src": "images/20210831-yryr20/sum.webp",
+                "src": "bookextra:images/20210831-yryr20/sum.webp",
                 "name": "特典汇总图",
                 "roles": [],
                 "goods": [],
@@ -1633,39 +1633,39 @@
         "title": "摇曳百合19卷",
         "aliases": ["yryr19", "摇曳百合19册漫画", "摇曳百合第19卷"],
         "date": "2020-12-23",
-        "cover": "images/20201223-yryr19/cover-01.webp",
+        "cover": "bookextra:images/20201223-yryr19/cover-01.webp",
         "desc": "活动时间：2020-12-23\n备注：摇曳百合19、大室家4同时发售，含各店铺购入特典+Animate联动圣诞新年特典。",
         "photos": [
             {
-                "src": "images/20201223-yryr19/cover-01.webp",
+                "src": "bookextra:images/20201223-yryr19/cover-01.webp",
                 "name": "普装版封面",
                 "roles": ["岁纳京子","赤座灯里"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20201223-yryr19/cover-02.webp",
+                "src": "bookextra:images/20201223-yryr19/cover-02.webp",
                 "name": "特装版封面",
                 "roles": ["岁纳京子","赤座灯里"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20201223-yryr19/extra.webp",
+                "src": "bookextra:images/20201223-yryr19/extra.webp",
                 "name": "小册子",
                 "roles": ["赤座灯里"],
                 "goods": ["册子/本子"],
                 "info": "特装版附赠"
             },
             {
-                "src": "images/20201223-yryr19/sum-01.webp",
+                "src": "bookextra:images/20201223-yryr19/sum-01.webp",
                 "name": "店铺特典汇总1",
                 "roles": [],
                 "goods": [],
                 "info": "各店铺购入特典一览"
             },
             {
-                "src": "images/20201223-yryr19/sum-02.webp",
+                "src": "bookextra:images/20201223-yryr19/sum-02.webp",
                 "name": "Animate限定活动汇总",
                 "roles": [],
                 "goods": [],
@@ -1768,39 +1768,39 @@
         "title": "摇曳百合18卷",
         "aliases": ["yryr18", "摇曳百合18册漫画", "摇曳百合第18卷"],
         "date": "2020-05-27",
-        "cover": "images/20200527-yryr18/cover-01.webp",
+        "cover": "bookextra:images/20200527-yryr18/cover-01.webp",
         "desc": "活动时间：2020-05-27\n备注：摇曳百合18卷发售，各店铺购入特典POP风插画卡。",
         "photos": [
             {
-                "src": "images/20200527-yryr18/cover-01.webp",
+                "src": "bookextra:images/20200527-yryr18/cover-01.webp",
                 "name": "普装版封面",
                 "roles": ["吉川千夏","船见结衣"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20200527-yryr18/cover-02.webp",
+                "src": "bookextra:images/20200527-yryr18/cover-02.webp",
                 "name": "特装版封面",
                 "roles": ["吉川千夏","船见结衣"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20200527-yryr18/extra.webp",
+                "src": "bookextra:images/20200527-yryr18/extra.webp",
                 "name": "小册子",
                 "roles": ["吉川千夏"],
                 "goods": ["册子/本子"],
                 "info": "特装版附赠"
             },
             {
-                "src": "images/20200527-yryr18/sum-01.webp",
+                "src": "bookextra:images/20200527-yryr18/sum-01.webp",
                 "name": "店铺特典汇总",
                 "roles": [],
                 "goods": [],
                 "info": "各店铺购入特典一览"
             },
             {
-                "src": "images/20200527-yryr18/sum-02.webp",
+                "src": "bookextra:images/20200527-yryr18/sum-02.webp",
                 "name": "宣传POP立绘汇总",
                 "roles": [],
                 "goods": [],
@@ -1875,32 +1875,32 @@
         "title": "摇曳百合17卷",
         "aliases": ["yryr17", "摇曳百合17册漫画", "摇曳百合第17卷"],
         "date": "2019-08-29",
-        "cover": "images/20190829-yryr17/cover-01.webp",
+        "cover": "bookextra:images/20190829-yryr17/cover-01.webp",
         "desc": "活动时间：2019-08-29\n备注：摇曳百合17卷发售，各店铺购入特典插画卡。",
         "photos": [
             {
-                "src": "images/20190829-yryr17/cover-01.webp",
+                "src": "bookextra:images/20190829-yryr17/cover-01.webp",
                 "name": "普装版封面",
                 "roles": ["杉浦绫乃","赤座灯里"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20190829-yryr17/cover-02.webp",
+                "src": "bookextra:images/20190829-yryr17/cover-02.webp",
                 "name": "特装版封面",
                 "roles": ["杉浦绫乃","赤座灯里"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20190829-yryr17/extra.webp",
+                "src": "bookextra:images/20190829-yryr17/extra.webp",
                 "name": "小册子",
                 "roles": ["赤座灯里"],
                 "goods": ["册子/本子"],
                 "info": "特装版附赠"
             },
             {
-                "src": "images/20190829-yryr17/sum.webp",
+                "src": "bookextra:images/20190829-yryr17/sum.webp",
                 "name": "店铺特典汇总",
                 "roles": [],
                 "goods": [],
@@ -2070,7 +2070,7 @@
                 "info": "TSUTAYA（ツタヤ）线上商店限定有償特典，立牌"
             },
             {
-                "src": "bookextra:images/20241224-23tsutaya/16.webp",
+                "src": "abookextr:images/20241224-23tsutaya/16.webp",
                 "name": "yryr16 TSUTAYA有償特典立牌",
                 "roles": ["娱乐部"],
                 "goods": ["立牌","书特"],
@@ -2131,32 +2131,32 @@
         "title": "大室家 9卷",
         "aliases": ["omrk9", "大室家第9卷", "大室家9"],
         "date": "2026-10-28",
-        "cover": "images/20261028-omrk9/cover-01.webp",
+        "cover": "bookextra:images/20261028-omrk9/cover-01.webp",
         "desc": "活动时间：2026-10-28\n备注：大室家第9卷，各店铺购入特典插画卡。",
         "photos": [
             {
-                "src": "images/20261028-omrk9/cover-01.webp",
+                "src": "bookextra:images/20261028-omrk9/cover-01.webp",
                 "name": "普装版封面",
                 "roles": ["高中组"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20261028-omrk9/cover-02.webp",
+                "src": "bookextra:images/20261028-omrk9/cover-02.webp",
                 "name": "特装版封面",
                 "roles": ["高中组"],
                 "goods": ["漫画书"],
                 "info": ""
             },
             {
-                "src": "images/20261028-omrk9/extra.webp",
+                "src": "bookextra:images/20261028-omrk9/extra.webp",
                 "name": "小册子",
                 "roles": ["相马未来","小川心"],
                 "goods": ["册子/本子"],
                 "info": "特装版附赠"
             },
             {
-                "src": "images/20261028-omrk9/sum.webp",
+                "src": "bookextra:images/20261028-omrk9/sum.webp",
                 "name": "特典汇总图",
                 "roles": [],
                 "goods": [],

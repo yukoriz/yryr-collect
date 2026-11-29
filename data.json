@@ -2221,5 +2221,224 @@
                 "info": "書泉百合部 / COMIC ZIN 等店铺购入特典（部分店铺除外）"
             }
         ]
-    }
+    },
+    {
+    "title": "大室家 8卷",
+    "aliases": ["omrk8", "大室家第8卷", "大室家8"],
+    "date": "2025-10-30",
+    "cover": "bookextra:images/20251030-omrk8/cover-01.webp",
+    "desc": "活动时间：2025-10-30\n备注：大室家第8卷，各店铺购入特典插画卡。",
+    "photos": [
+        {
+            "src": "bookextra:images/20251030-omrk8/cover-01.webp",
+            "name": "普装版封面",
+            "roles": ["小学组"],
+            "goods": ["漫画书"],
+            "info": ""
+        },
+        {
+            "src": "bookextra:images/20251030-omrk8/cover-02.webp",
+            "name": "特装版封面",
+            "roles": ["小学组"],
+            "goods": ["漫画书"],
+            "info": ""
+        },
+        {
+            "src": "bookextra:images/20251030-omrk8/extra.webp",
+            "name": "小册子",
+            "roles": ["大室家","大室抚子","小学组"],
+            "goods": ["册子/本子"],
+            "info": "特装版附赠，大室家相册插画集"
+        },
+        {
+            "src": "bookextra:images/20251030-omrk8/sum.webp",
+            "name": "特典汇总图",
+            "roles": [],
+            "goods": [],
+            "info": "各店铺购入特典一览"
+        },
+        {
+            "src": "bookextra:images/20251030-omrk8/01.webp",
+            "name": "omrk8蜜瓜特典",
+            "roles": ["三轮蓝"],
+            "goods": ["书特"],
+            "info": "メロンブックス（Melonbooks）购入特典"
+        },
+        {
+            "src": "bookextra:images/20251030-omrk8/02.webp",
+            "name": "omrk8虎穴特典",
+            "roles": ["八重野美穗"],
+            "goods": ["书特"],
+            "info": "とらのあな（Toranoana 虎之穴）购入特典"
+        },
+        {
+            "src": "bookextra:images/20251030-omrk8/03.webp",
+            "name": "omrk8G店特典",
+            "roles": ["园川惠"],
+            "goods": ["书特"],
+            "info": "ゲーマーズ（Gamers）购入特典"
+        },
+        {
+            "src": "bookextra:images/20251030-omrk8/04.webp",
+            "name": "omrk8A店特典",
+            "roles": ["大室抚子"],
+            "goods": ["书特"],
+            "info": "アニメイト（Animate）购入特典"
+        },
+        {
+            "src": "bookextra:images/20251030-omrk8/05.webp",
+            "name": "omrk8应援店特典",
+            "roles": ["高中组"],
+            "goods": ["书特"],
+            "info": "書泉百合部 / COMIC ZIN / WonderGOO、喜久屋書店等店铺购入特典（部分店铺除外）"
+        }
+    ]
+},
+{
+    "title": "大室家 7卷",
+    "aliases": ["omrk7", "大室家第7卷", "大室家7"],
+    "date": "2024-02-29",
+    "cover": "bookextra:images/20240229-omrk7/cover-01.webp",
+    "desc": "活动时间：2024-02-29\n备注：大室家第7卷，各店铺购入特典插画卡。",
+    "photos": [
+        {
+            "src": "bookextra:images/20240229-omrk7/cover-01.webp",
+            "name": "普装版封面",
+            "roles": ["大室家"],
+            "goods": ["漫画书"],
+            "info": ""
+        },
+        {
+            "src": "bookextra:images/20240229-omrk7/cover-02.webp",
+            "name": "特装版封面",
+            "roles": ["大室家"],
+            "goods": ["漫画书"],
+            "info": ""
+        },
+        {
+            "src": "bookextra:images/20240229-omrk7/extra.webp",
+            "name": "小册子",
+            "roles": ["大室家"],
+            "goods": ["册子/本子"],
+            "info": "特装版附赠"
+        },
+        {
+            "src": "bookextra:images/20240229-omrk7/sum.webp",
+            "name": "特典汇总图",
+            "roles": [],
+            "goods": [],
+            "info": "各店铺购入特典一览"
+        },
+        {
+            "src": "bookextra:images/20240229-omrk7/01.webp",
+            "name": "omrk7蜜瓜特典",
+            "roles": ["大室花子"],
+            "goods": ["书特"],
+            "info": "メロンブックス（Melonbooks）购入特典"
+        },
+        {
+            "src": "bookextra:images/20240229-omrk7/02.webp",
+            "name": "omrk7A店特典",
+            "roles": ["大室樱子"],
+            "goods": ["书特"],
+            "info": "アニメイト（Animate）购入特典"
+        },
+        {
+            "src": "bookextra:images/20240229-omrk7/03.webp",
+            "name": "omrk7虎穴特典",
+            "roles": ["古谷向日葵","古谷枫"],
+            "goods": ["书特"],
+            "info": "とらのあな（Toranoana 虎之穴）购入特典"
+        },
+        {
+            "src": "bookextra:images/20240229-omrk7/04.webp",
+            "name": "omrk7G店特典",
+            "roles": ["大室抚子"],
+            "goods": ["书特"],
+            "info": "ゲーマーズ（Gamers）购入特典"
+        },
+        {
+            "src": "bookextra:images/20240229-omrk7/05.webp",
+            "name": "omrk7应援店特典",
+            "roles": ["小学组"],
+            "goods": ["书特"],
+            "info": "書泉百合部 / COMIC ZIN 等店铺购入特典（部分店铺除外）"
+        }
+    ]
+},
+{
+    "title": "大室家 6卷",
+    "aliases": ["omrk6", "大室家第6卷", "大室家6"],
+    "date": "2022-12-26",
+    "cover": "bookextra:images/20221226-omrk6/cover-01.webp",
+    "desc": "活动时间：2022-12-26\n备注：大室家第6卷，各店铺购入特典插画卡。",
+    "photos": [
+        {
+            "src": "bookextra:images/20221226-omrk6/cover-01.webp",
+            "name": "普装版封面",
+            "roles": ["高中组"],
+            "goods": ["漫画书"],
+            "info": ""
+        },
+        {
+            "src": "bookextra:images/20221226-omrk6/cover-02.webp",
+            "name": "特装版封面",
+            "roles": ["高中组"],
+            "goods": ["漫画书"],
+            "info": ""
+        },
+        {
+            "src": "bookextra:images/20221226-omrk6/extra.webp",
+            "name": "小册子",
+            "roles": ["高中组"],
+            "goods": ["册子/本子"],
+            "info": "特装版附赠"
+        },
+        {
+            "src": "bookextra:images/20221226-omrk6/sum.webp",
+            "name": "特典汇总图",
+            "roles": [],
+            "goods": [],
+            "info": "各店铺购入特典一览"
+        },
+        {
+            "src": "bookextra:images/20221226-omrk6/01.webp",
+            "name": "omrk6蜜瓜特典",
+            "roles": ["大室花子"],
+            "goods": ["书特"],
+            "info": "メロンブックス（Melonbooks）购入特典"
+        },
+        {
+            "src": "bookextra:images/20221226-omrk6/02.webp",
+            "name": "omrk6A店特典",
+            "roles": ["高崎美咲"],
+            "goods": ["书特"],
+            "info": "アニメイト（Animate）购入特典"
+        },
+        {
+            "src": "bookextra:images/20221226-omrk6/03.webp",
+            "name": "omrk6G店特典",
+            "roles": ["小川心"],
+            "goods": ["书特"],
+            "info": "ゲーマーズ（Gamers）购入特典"
+        },
+        {
+            "src": "bookextra:images/20221226-omrk6/04.webp",
+            "name": "omrk6虎穴特典",
+            "roles": ["相马未来"],
+            "goods": ["书特"],
+            "info": "とらのあな（Toranoana 虎之穴）购入特典"
+        },
+        {
+            "src": "bookextra:images/20221226-omrk6/05.webp",
+            "name": "omrk6应援店特典",
+            "roles": ["大室花子","大室樱子"],
+            "goods": ["书特"],
+            "info": "書泉百合部 / COMIC ZIN / WonderGOO、喜久屋書店等店铺购入特典（部分店铺除外）"
+        }
+    ]
+}
+
+
+
 ]

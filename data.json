@@ -2437,7 +2437,191 @@
             "info": "書泉百合部 / COMIC ZIN / WonderGOO、喜久屋書店等店铺购入特典（部分店铺除外）"
         }
     ]
+},
+{
+    "title": "关于我转生变成史莱姆这档事 × 摇曳百合 联动漫画",
+    "aliases": ["slmakr1", "slime yryr", "史莱姆联动摇曳百合1", "slmak1"],
+    "date": "2021-08-31",
+    "cover": "bookextra:images/20210831-slmakr1/cover.webp",
+    "desc": "活动时间：2021-08-31\n备注：史莱姆×摇曳百合联动漫画，各店铺购入特典插画卡。",
+    "photos": [
+        {
+            "src": "bookextra:images/20210831-slmakr1/cover.webp",
+            "name": "漫画封面",
+            "roles": ["娱乐部"],
+            "goods": ["漫画书"],
+            "info": ""
+        },
+        {
+            "src": "bookextra:images/20210831-slmakr1/extra.webp",
+            "name": "小册子",
+            "roles": ["船见真理"],
+            "goods": ["册子/本子"],
+            "info": "特装版附赠"
+        },
+        {
+            "src": "bookextra:images/20210831-slmakr1/sum.webp",
+            "name": "特典汇总图",
+            "roles": [],
+            "goods": [],
+            "info": "各店铺购入特典一览"
+        },
+        {
+            "src": "bookextra:images/20210831-slmakr1/01.webp",
+            "name": "slmakr1 G店特典",
+            "roles": ["岁纳京子"],
+            "goods": ["书特"],
+            "info": "ゲーマーズ（Gamers）购入特典"
+        },
+        {
+            "src": "bookextra:images/20210831-slmakr1/02.webp",
+            "name": "slmakr1 A店特典",
+            "roles": ["岁纳京子"],
+            "goods": ["书特"],
+            "info": "アニメイト（Animate）购入特典"
+        },
+        {
+            "src": "bookextra:images/20210831-slmakr1/03.webp",
+            "name": "slmakr1 虎穴特典",
+            "roles": ["岁纳京子"],
+            "goods": ["书特"],
+            "info": "とらのあな（Toranoana 虎之穴）购入特典"
+        },
+        {
+            "src": "bookextra:images/20210831-slmakr1/04.webp",
+            "name": "slmakr1 蜜瓜特典",
+            "roles": ["岁纳京子"],
+            "goods": ["书特"],
+            "info": "メロンブックス（Melonbooks）购入特典"
+        },
+        {
+            "src": "bookextra:images/20210831-slmakr1/05.webp",
+            "name": "slmakr1 应援店特典",
+            "roles": ["岁纳京子"],
+            "goods": ["书特"],
+            "info": "应援店购入特典"
+        }
+    ]
+},
+{
+    "title": "关于我转生变成史莱姆这档事 × 摇曳百合 联动漫画2卷",
+    "aliases": ["slmakr2", "slime yryr2", "史莱姆联动摇曳百合2", "slmak2"],
+    "date": "2023-04-18",
+    "cover": "bookextra:images/20230418-slmakr2/cover.webp",
+    "desc": "活动时间：2023-04-18\n备注：史莱姆×摇曳百合联动漫画第2卷，各店铺购入特典插画卡/特典纸。",
+    "photos": [
+        {
+            "src": "bookextra:images/20230418-slmakr2/cover.webp",
+            "name": "漫画封面",
+            "roles": [],
+            "goods": ["漫画书"],
+            "info": ""
+        },
+        {
+            "src": "bookextra:images/20230418-slmakr2/sum.webp",
+            "name": "特典汇总图",
+            "roles": [],
+            "goods": [],
+            "info": "各店铺购入特典一览"
+        },
+        {
+            "src": "bookextra:images/20230418-slmakr2/01.webp",
+            "name": "slmakr2 G店特典",
+            "roles": ["杉浦绫乃","古谷向日葵","池田千岁"],
+            "goods": ["书特"],
+            "info": "ゲーマーズ（Gamers）购入特典插画卡"
+        },
+        {
+            "src": "bookextra:images/20230418-slmakr2/02.webp",
+            "name": "slmakr2 蜜瓜特典",
+            "roles": ["杉浦绫乃"],
+            "goods": ["书特"],
+            "info": "メロンブックス（Melonbooks）购入特典插画卡"
+        },
+        {
+            "src": "bookextra:images/20230418-slmakr2/03.webp",
+            "name": "slmakr2 A店特典",
+            "roles": ["古谷向日葵"],
+            "goods": ["书特"],
+            "info": "アニメイト（Animate）购入特典插画卡"
+        },
+        {
+            "src": "bookextra:images/20230418-slmakr2/04.webp",
+            "name": "slmakr2 虎穴通贩特典",
+            "roles": ["池田千岁"],
+            "goods": ["书特"],
+            "info": "とらのあな（Toranoana虎之穴）通贩购入特典插画卡"
+        },
+        {
+            "src": "bookextra:images/20230418-slmakr2/05.webp",
+            "name": "slmakr2 应援店特典",
+            "roles": ["古谷向日葵","杉浦绫乃","池田千岁"],
+            "goods": ["书特"],
+            "info": "書泉百合部/COMIC ZIN等应援店购入特典特典纸（部分店铺除外）"
+        }
+    ]
+},
+{
+    "title": "关于我转生变成史莱姆这档事 × 摇曳百合 联动漫画3卷",
+    "aliases": ["slmakr3", "slime yryr3", "史莱姆联动摇曳百合3", "slmak3"],
+    "date": "2025-04-17",
+    "cover": "bookextra:images/20250417-slmakr3/cover.webp",
+    "desc": "活动时间：2025-04-17\n备注：史莱姆×摇曳百合联动漫画第3卷，各店铺购入特典插画卡/色纸/特典纸。",
+    "photos": [
+        {
+            "src": "bookextra:images/20250417-slmakr3/cover.webp",
+            "name": "漫画封面",
+            "roles": ["杉浦绫乃","岁纳京子"],
+            "goods": ["漫画书"],
+            "info": ""
+        },
+        {
+            "src": "bookextra:images/20250417-slmakr3/sum.webp",
+            "name": "特典汇总图",
+            "roles": [],
+            "goods": [],
+            "info": "各店铺购入特典一览"
+        },
+        {
+            "src": "bookextra:images/20250417-slmakr3/01.webp",
+            "name": "slmakr3 蜜瓜特典",
+            "roles": ["杉浦绫乃"],
+            "goods": ["书特"],
+            "info": "メロンブックス（Melonbooks）购入特典插画卡"
+        },
+        {
+            "src": "bookextra:images/20250417-slmakr3/02.webp",
+            "name": "slmakr3 A店特典",
+            "roles": ["岁纳京子"],
+            "goods": ["书特"],
+            "info": "アニメイト（Animate）购入特典插画卡"
+        },
+        {
+            "src": "bookextra:images/20250417-slmakr3/03.webp",
+            "name": "slmakr3 虎穴特典",
+            "roles": ["吉川千夏"],
+            "goods": ["书特"],
+            "info": "とらのあな（Toranoana虎之穴）购入特典插画卡"
+        },
+        {
+            "src": "bookextra:images/20250417-slmakr3/04.webp",
+            "name": "slmakr3 G店特典",
+            "roles": ["大室樱子","古谷向日葵"],
+            "goods": ["书特", "色纸"],
+            "info": "ゲーマーズ（Gamers）购入特典迷你色纸"
+        },
+        {
+            "src": "bookextra:images/20250417-slmakr3/05.webp",
+            "name": "slmakr3 应援店特典",
+            "roles": ["杉浦绫乃","岁纳京子"],
+            "goods": ["书特"],
+            "info": "書泉百合部/COMIC ZIN/まんが王等应援店购入特典特典纸（部分店铺除外）"
+        }
+    ]
 }
+
+
+
 
 
 
